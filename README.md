@@ -1,5 +1,7 @@
 # WordHunter Learning for World of Warcraft: Forever
 
+> **Superseded (December 2026).** This bundle was built for the September 2026 beta and pins older addon versions (WordHunterWoW 1.19.4, ENPanel 1.6.3, Dictionary-DE 1.5.0, Voice-DE 1.1.2). For current installs use the individual addon repositories: `WordHunterWoW`, `WordHunterWoW-ENPanel`, `WordHunterWoW-ENPanel-Items`, `WordHunterWoW-Dictionary-DE`, `WordHunterWoW-Voice-DE` and the regional voice packs. The root MIT license covers the packaging only; each bundled addon keeps its own license (see the per-folder LICENSE/NOTICE files).
+
 The WordHunter addons -- quest words you can click and learn, the English text
 of the quest beside the German one, a German dictionary, and a German voice
 reading the quest giver's lines -- packaged for the **World of Warcraft:
